@@ -142,7 +142,7 @@ technical recommendations, and preliminary detection thresholds.
 I manually entered the source code to familiarize myself with
 its structure, functionality, and underlying programming concepts.
 
-Python development was conducted using a JetBrains IDE.
+Go development was conducted using JetBrains GoLand IDE.
 Initial testing confirmed execution and data collection through
 generated logs. No anomalous activity was observed during these
 sessions. Detection accuracy, false-positive rates, and overall
