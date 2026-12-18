@@ -142,10 +142,7 @@ technical recommendations, and preliminary detection thresholds.
 I manually entered the source code to familiarize myself with
 its structure, functionality, and underlying programming concepts.
 
-Development and initial execution testing were conducted locally
-on an Apple Silicon MacBook Pro M3 Pro using JetBrains development
-environments.
-
+Python development was conducted using a JetBrains IDE.
 Initial testing confirmed execution and data collection through
 generated logs. No anomalous activity was observed during these
 sessions. Detection accuracy, false-positive rates, and overall
