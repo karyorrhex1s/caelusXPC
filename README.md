@@ -143,9 +143,8 @@ I manually entered the source code to familiarize myself with
 its structure, functionality, and underlying programming concepts.
 
 Go development was conducted using JetBrains GoLand IDE.
-Initial testing confirmed execution and data collection through
-generated logs. No anomalous activity was observed during these
-sessions. Detection accuracy, false-positive rates, and overall
+Placeholders were implented to serve as a template for for future 
+use and modularity. Detection accuracy, false-positive rates, and overall
 effectiveness have not yet been empirically validated.
 
 Development was temporarily paused due to personal circumstances.
